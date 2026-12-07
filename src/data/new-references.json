@@ -336,42 +336,7 @@
         "uni01D2":              ["uni030C.LCCM", "o"],
         "uni01D3":              ["uni030C", "U"],
         "uni01D4":              [["uni030C.LCCM", [{"op":"translate","dx":-30.0,"dy":0.0}]], "u"],
-        "uni01D5": [
-            ["U", [{"op":"translate","dx":0.0,"dy":0.0}]],
-            ["dieresis", [{"op":"translate","dx":0.0,"dy":130.0}]],
-            ["uni0304", [{"op":"translate","dx":4.0,"dy":134.0}]]
-        ],
-        "uni01D6":              [["uni0304", [{"op":"translate","dx":-40.0,"dy":-8.0}]], "udieresis"],
-        "uni01D7": [
-            ["U", [{"op":"translate","dx":0.0,"dy":0.0}]],
-            ["dieresis", [{"op":"translate","dx":0.0,"dy":130.0}]],
-            ["acutecomb", [{"op":"translate","dx":4.0,"dy":214.0}]]
-        ],
-        "uni01D8":              [["acutecomb", [{"op":"translate","dx":-36.0,"dy":4.0}]], "udieresis"],
-        "uni01D9": [
-            ["U", [{"op":"translate","dx":0.0,"dy":0.0}]],
-            ["dieresis", [{"op":"translate","dx":0.0,"dy":130.0}]],
-            ["uni030C", [{"op":"translate","dx":0.0,"dy":144.0}]]
-        ],
-        "uni01DA":              [["uni030C", [{"op":"translate","dx":-20.0,"dy":4.0}]], "udieresis"],
-        "uni01DB": [
-            ["U", [{"op":"translate","dx":0.0,"dy":0.0}]],
-            ["dieresis", [{"op":"translate","dx":0.0,"dy":130.0}]],
-            ["gravecomb", [{"op":"translate","dx":-4.0,"dy":219.0}]]
-        ],
-        "uni01DC":              [["gravecomb", [{"op":"translate","dx":-44.0,"dy":-16.0}]], "udieresis"],
         "uni01DD":              [["e", [{"op":"scale","x":-1,"y":-1,"cx":503.995,"cy":378.0}]]],
-        "uni01DE": [
-            ["dieresis", [{"op":"translate","dx":0.0,"dy":130.0}]],
-            ["uni0304", [{"op":"translate","dx":0.0,"dy":137.0}]]
-        ],
-        "uni01DF":              [["uni0304", [{"op":"translate","dx":-80.0,"dy":-28.0}]], "adieresis"],
-        "uni01E0": [
-            ["A", [{"op":"translate","dx":0.0,"dy":0.0}]],
-            ["uni0304", [{"op":"translate","dx":0.0,"dy":147.0}]],
-            ["uni0307", [{"op":"translate","dx":0.0,"dy":-60.0}]]
-        ],
-        "uni01E1":              [["uni0304", [{"op":"translate","dx":-100.0,"dy":-28.0}]], "uni0227"],
         "uni01E2":              [["uni0304", [{"op":"translate","dx":160.0,"dy":0.0}]], "AE"],
         "uni01E3":              ["uni0304.LCCM", "ae"],
         "uni01E8":              ["uni030C", "K"],
@@ -420,26 +385,8 @@
         "uni0227":              [["uni0307.LCCM", [{"op":"translate","dx":-80.0,"dy":0.0}]], "a"],
         "uni0228":              [["uni0327", [{"op":"translate","dx":0.0,"dy":-0.2665}]], "E"],
         "uni0229":              [["uni0327", [{"op":"translate","dx":14.8701,"dy":-20.2665}]], "e"],
-        "uni022A": [
-            "O",
-            ["uni0308", [{"op":"translate","dx":0.0,"dy":-80.0}]],
-            ["uni0304", [{"op":"translate","dx":0.0,"dy":127.0}]]
-        ],
-        "uni022B":              [["uni0304", [{"op":"translate","dx":0.0,"dy":-28.0}]], "odieresis"],
-        "uni022C":              [["uni0304", [{"op":"translate","dx":12.0,"dy":236.0}]], "Otilde"],
-        "uni022D": [
-            "o",
-            ["tildecomb", [{"op":"translate","dx":0.0,"dy":-239.0}]],
-            ["uni0304", [{"op":"translate","dx":32.0,"dy":17.0}]]
-        ],
         "uni022E":              ["uni0307", "O"],
         "uni022F":              ["uni0307.LCCM", "o"],
-        "uni0230": [
-            "O",
-            ["uni0307", [{"op":"translate","dx":0.0,"dy":-53.0}]],
-            ["uni0304", [{"op":"translate","dx":0.0,"dy":152.0}]]
-        ],
-        "uni0231":              [["uni0304", [{"op":"translate","dx":0.0,"dy":-28.0}]], "uni022F"],
         "uni0232":              ["uni0304", "Y"],
         "uni0233":              ["uni0304.LCCM", "y"],
         "uni0245":              [["V", [{"op":"scale","x":-1,"y":-1,"cx":503.995,"cy":527.995}]]],
