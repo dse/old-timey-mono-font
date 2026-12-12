@@ -12,6 +12,8 @@ from otm.generated import GENERATED_GLYPH_CODES
 DEFAULT_WIDTH = 1008
 DEFAULT_STROKE_WIDTH = 96
 
+stderr_fd = os.dup(2)
+
 def main():
     global args
     parser = argparse.ArgumentParser()
@@ -81,7 +83,13 @@ def main():
             continue
         fill = item.code in FILL_GLYPHS or glyph.glyphname in FILL_GLYPHS
         # print("%s: stroking ..." % glyph.glyphname)
-        glyph.stroke("circular", stroke_width, removeinternal=fill)
+        try:
+            os.close(2)
+            glyph.stroke("circular", stroke_width, removeinternal=fill)
+            os.dup2(stderr_fd, 2)
+        except Exception:
+            os.dup2(stderr_fd, 2)
+            raise Exception
 
     if args.filename.endswith('.sfd'):
         font.save(args.filename)
