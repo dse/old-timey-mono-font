@@ -25,6 +25,6 @@ def main():
     if not len(svg_filenames):
         raise Exception("no SVGs to import")
 
-    index_svg_filenames(svg_filenames, verbose=True)
+    index_svg_filenames(svg_filenames, verbose=args.verbose)
 
 main()

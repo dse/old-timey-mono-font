@@ -18,6 +18,6 @@ def main():
     args = parser.parse_args()
 
     font = fontforge.open(args.filename)
-    index_glyphs(font, verbose=True)
+    index_glyphs(font, verbose=args.verbose)
 
 main()

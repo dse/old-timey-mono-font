@@ -23,8 +23,8 @@ def main():
 
     font = fontforge.open(args.filename)
 
-    svg_list, svg_dict = index_svg_filenames(svg_filenames, verbose=True)
-    glyph_list, glyph_dict = index_glyphs(font, verbose=True)
-    match_glyphs(svg_list, svg_dict, glyph_list, glyph_dict, verbose=True)
+    svg_list, svg_dict = index_svg_filenames(svg_filenames, verbose=args.verbose)
+    glyph_list, glyph_dict = index_glyphs(font, verbose=args.verbose)
+    match_glyphs(svg_list, svg_dict, glyph_list, glyph_dict, verbose=args.verbose)
 
 main()
